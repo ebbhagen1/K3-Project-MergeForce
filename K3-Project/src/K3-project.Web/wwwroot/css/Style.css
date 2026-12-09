@@ -13,11 +13,13 @@
     --radius: 1.25rem;
     --shadow: 0 10px 28px rgb(31 64 48 / 7%);
 }
-
+.site-header h1 {
+    color: #a34a26;
+}
 
 /* menyn följer med när man scrollar */
 header {
-    background-color: #beb4a1;
+    background-color: var(--paper);
     padding: 1rem 2rem;
     position: sticky;   
     top: 0;

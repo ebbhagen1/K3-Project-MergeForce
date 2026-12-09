@@ -12,5 +12,9 @@ public class Equipment
         EquipmentPrice = price;
         EquipmentId = id;
     }
+    public string GetDescription()
+    {
+        return $"ID: {EquipmentId} - Price: {EquipmentPrice} - Name: {EquipmentName}";
+    }
   
 }
