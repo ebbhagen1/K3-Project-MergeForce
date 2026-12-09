@@ -1,30 +1,27 @@
-## Daily Scrum – datum
-
-### Framsteg mot sprintmålet
-
-### Arbete till nästa avstämning
-
-### Hinder eller risker
-
-### Hjälp eller beslut som behövs
-
-### Förändring i planen eller tavlan
 
 
-## Daily Scrum – datum 09/12/26 SM = Valentin & PO = P-A 
+## Daily scrum
+Daily Scrum – 2026-12-09
+SM = Valentin & PO = P-A
 
-- Vad finns redan från måndagens workshop och/eller tidigare kurs?
-Vi valde att börja med Resurskollen och det som fanns var erfarenhet men inget projekt.
+- What do we already have from Monday’s workshop and/or previous coursework?
 
-- Vad behöver vi åstadkomma idag för att komma närmare vårt mål?
-skissat en enkel domänmodell och byggt en liten körbar C#-del med fiktiva data.
+We decided to start with Resurskollen. We had prior experience, but no existing project.
 
-- Finns hinder, beroenden eller frågor som behöver utbildarens hjälp?
-Nej, vi har frågat upp och redan fått svar.
+- What do we need to accomplish today to move closer to our goal?
 
-- Vem behöver stöd eller granskning?
-Vi har 2 st review i kanban som löser veckans mål.
+We have sketched a simple domain model and built a small, runnable C# component using fictional data.
 
-- Behöver vi anpassa dagens plan eller tavla?
-Vi behöver delge uppgifter i kanban så alla får egna spårbara bidrag.
+- Are there any blockers, dependencies, or questions that require the instructor’s help?
+
+No. We have already raised our questions and received answers.
+
+- Who needs support or a review?
+
+We have two reviews in Kanban that will help us achieve this week’s goals.
+
+- Do we need to adjust today’s plan or board?
+
+We need to assign tasks in kanban so that everyone has their own trackable contributions.
+
 ---
