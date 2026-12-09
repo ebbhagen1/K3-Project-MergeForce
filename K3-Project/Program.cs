@@ -15,7 +15,7 @@ class Program
 
         foreach (Equipment equipment in equipmentList)
         {
-            Console.WriteLine($"ID: {equipment.EquipmentId}, Name: {equipment.EquipmentName}, Price: {equipment.EquipmentPrice}");
+            Console.WriteLine(equipment.GetDescription());
         }
     }
 }
