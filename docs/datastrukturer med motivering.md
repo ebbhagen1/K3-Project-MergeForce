@@ -1,20 +1,20 @@
-# Datastruktur med generics
+# Data structure using generics
 
-## Equipment i Dictionary 
+## Equipment in a Dictionary
 
-### Behov
-- Behovet var för att samla equipment/object i Dictionary så vi kunde söka efter unika nycklar. 
-  
-### Operation
-  - Vi använde Try.Add för att lägga till listan i en Dictionary.
-    
-### Avvägning
-- Vi valde Dictionary för att koppla nyckel till rätt equipment object.
-
-## val 2
-
-### Behov
+### Requirement
+- The requirement was to collect equipment/objects in a Dictionary so that we could search using unique keys.
 
 ### Operation
+- We used TryAdd to add the items to a Dictionary.
 
-### Avvägning
+### Trade-off
+- We chose a Dictionary to map each key to the corresponding equipment object.
+
+## Option 2
+
+### Requirement
+
+### Operation
+
+### Trade-off
