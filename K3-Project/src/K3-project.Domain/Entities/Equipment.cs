@@ -4,17 +4,23 @@ public class Equipment
 {
     public int EquipmentId { get; }
     public string EquipmentName { get; }
-    public decimal EquipmentPrice { get; }
+    public string Description { get; }
+    public bool Status { get; }
+    public int FKCategoryId { get; }
+    public int FKLocationId { get; }
 
-    public Equipment(int id, string name, decimal price)
+    public Equipment(int id, string name, string description, bool status, int fkCategoryId, int fkLocationId)
     {
         EquipmentName = name;
-        EquipmentPrice = price;
         EquipmentId = id;
+        Description = description;
+        Status = status;
+        FKCategoryId = fkCategoryId;
+        FKLocationId = fkLocationId;
     }
     public string GetDescription()
     {
-        return $"ID: {EquipmentId} - Price: {EquipmentPrice} - Name: {EquipmentName}";
+        return $"ID: {EquipmentId} - Name: {EquipmentName}";
     }
   
 }

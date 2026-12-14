@@ -8,9 +8,26 @@ class Program
     {
         List<Equipment> equipmentList = new List<Equipment>
         {
-            new Equipment(1, "Kamera", 1500.00m),
-            new Equipment(2, "Mikrofon", 300.00m),
-            new Equipment(1, "Spadel", 20.00m)
+            new Equipment(3, "Kamera", "Canon EOS", false, 1, 1),
+            new Equipment(1, "Spadel", "Röd", false, 2, 1),
+            new Equipment(2, "Mikrofon", "HyperX", true, 1, 2)
+            
+        };
+
+        List<Category> categoryList = new List<Category>
+        {
+            new Category(1, "Film"),
+            new Category(2, "Trädgård")
+        };
+
+        List<Location> locationList = new List<Location>
+        {
+            new Location(1, "Förråd", "Har tre hyllor"),
+            new Location(2, "Klubbstugan", "Har fem hyllor")
+        };
+        List<LoanRequest> loanRequestList = new List<LoanRequest>
+        {
+            new LoanRequest(1, "Fred Dull", "fred.dull@email.se", new DateTime(2027, 1, 2), new DateTime(2027, 1, 15), new DateTime(2027, 1, 29), 2)
         };
 
         //foreach (Equipment equipment in equipmentList)
@@ -25,6 +42,22 @@ class Program
         FindEquipment(99, equipmentsById);
 
 
+        var equipmentById = equipmentList
+            .Where(equipment => equipment.FKCategoryId == 1)
+            .OrderBy(equipment => equipment.EquipmentId)
+            .Select(equipment => $"{equipment.EquipmentId} | {equipment.EquipmentName} | {FindCategoryName(equipment.FKCategoryId, categoryList)} | {equipment.Description}");
+
+        Console.WriteLine("Order by id:");
+        foreach(string line in equipmentById)
+        {
+            Console.WriteLine(line);
+        }
+
+        var equipmentByCategory = equipmentList.GroupBy(equipment => equipment.FKCategoryId);
+        foreach(var group in equipmentByCategory)
+        {
+            Console.WriteLine($"{FindCategoryName(group.Key, categoryList)}: {group.Count()}");
+        }
 
         static void EquipmentDictionary(List<Equipment> equipmentList, Dictionary<int, Equipment> equipmentsById)
         {
@@ -55,8 +88,17 @@ class Program
                 Console.WriteLine("Item was not found");
             }
         }
-
         
-        
+        static string FindCategoryName(int key, List<Category> categoryList)
+        {
+            foreach(Category category in categoryList)
+            {
+                if(category.CategoryId == key)
+                {
+                    return category.CategoryName;
+                }
+            }
+            return "Okänd";
+        }
     }
 }
