@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Föreningen-Resurskollen</title>
-    <script src="js/app.js" defer></script>
+    <script src="Js/app.js" defer></script>
     <link rel="stylesheet" href="css/Style.css">
 </head>
 
@@ -24,10 +24,14 @@
 
   <main>
         <h2>Catalog</h2>
-            <ul>
-                <li>Tält</li>
-                <li>Spade</li>
-            </ul>
+            <section class="catalog">
+                <div class="heading">
+                    <h2>Equipment</h2>
+                    <span>Sorted by name · A–Ö</span>
+                </div>
+                <p id="result" role="status"></p>
+                <ul id="equipment"></ul>
+            </section>
   </main>
     
     <footer class="footer-content">
