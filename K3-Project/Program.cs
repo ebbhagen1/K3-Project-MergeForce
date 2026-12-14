@@ -22,6 +22,10 @@ class Program
 
         EquipmentDictionary(equipmentList, equipmentsById);
 
+        FindEquipment(99, equipmentsById);
+
+
+
         static void EquipmentDictionary(List<Equipment> equipmentList, Dictionary<int, Equipment> equipmentsById)
         {
             foreach (Equipment equipment in equipmentList)
@@ -40,15 +44,19 @@ class Program
                 }
             }
         }
+        static void FindEquipment(int key, Dictionary<int, Equipment> equipmentsById)
+        {
+            if (equipmentsById.TryGetValue(key, out Equipment? found))
+            {
+                Console.WriteLine($"Found: {found.GetDescription()}");
+            }
+            else
+            {
+                Console.WriteLine("Item was not found");
+            }
+        }
+
         
-        if (equipmentsById.TryGetValue(99, out Equipment? found))
-        {
-            Console.WriteLine($"Found: {found.GetDescription()}");
-        }
-        else
-        {
-            Console.WriteLine("Item was not found");
-        }
         
     }
 }
