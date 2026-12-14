@@ -1,3 +1,41 @@
+/* Catalog search */
+#filters * { box-sizing: border-box; }
+.hero + main form { margin-top: -3.4rem; }
+form {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 6px 22px #1438290e;
+    align-items: end;
+}
+
+label { flex: 1 1 150px; min-width: 0; font-size: .9rem; font-weight: 600; }
+label:first-child { flex-grow: 2; }
+input, select, button {
+    background: white;
+    color: var(--text);
+    border: 1px solid #c8d3cd;
+    border-radius: 8px;
+    padding: 0 .85rem;
+    height: 46px;
+    font: 1rem "Segoe UI", Arial, sans-serif;
+}
+
+input, select { width: 100%; margin-top: .4rem; }
+button { cursor: pointer; font-weight: 600; }
+button[type="submit"] { background: var(--green); color: white; padding: 0 1.65rem; }
+button:hover { background: #e3eee8; }
+button[type="submit"]:hover { background: #092f24; }
+
+@media (max-width: 600px) {
+    label { flex-basis: 100%; }
+    button, button[type="submit"] { flex: 1; padding: 0 .4rem; }
+}
+
 /* Färger och grundstil */
 :root {
     --paper: #fcf8ef;

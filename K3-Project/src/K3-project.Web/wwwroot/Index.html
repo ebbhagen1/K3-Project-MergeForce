@@ -23,6 +23,25 @@
   </header>
 
   <main>
+    <form id="filters" role="search" method="get">
+        <label>Equipment name
+            <input type="search" id="name" name="name" placeholder="Search equipment">
+        </label>
+        <label>Category
+            <select id="category" name="category">
+                <option value="">All categories</option>
+                <option>Media</option>
+                <option>Outdoor</option>
+                <option>Tools</option>
+            </select>
+        </label>
+        <label>Location
+            <input type="search" id="location" name="location" placeholder="Room or storage">
+        </label>
+        <button type="submit">Search</button>
+        <button type="reset">Clear filters</button>
+    </form>
+
         <h2>Catalog</h2>
             <ul>
                 <li>Tält</li>
