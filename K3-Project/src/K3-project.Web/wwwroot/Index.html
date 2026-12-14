@@ -9,18 +9,25 @@
 </head>
 
 <body> 
-  <header class="site-header" id="top">
-        <h1><strong>MENY</strong></h1>
-        <nav aria-label="Huvudmeny">
-        <ul> 
-            <li><a href="#catalog">Catalog</a></li>
-            <li><a href="#booking">Sign up</a></li>
-            <li><a href="#filtration">Search and filtration</a></li>
-            <li><a href="#contact">Contact for technical support!</a></li>
-            <li><a href="#about">About us!</a></li>
-        </ul>
-        </nav>
-  </header>
+    <header id="top">
+        <div class="wrap bar">
+            <a class="brand" href="#top">Resurskollen</a>
+            <nav aria-label="Main navigation">
+                <a href="#catalog">Catalog</a>
+                <a href="#filtration">Search</a>
+                <a href="#booking">Borrowing</a>
+                <a href="#about">About us</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+        <div class="hero" id="catalog">
+            <div class="wrap">
+                <h1>Equipment catalog</h1>
+                <p id="filtration">Find equipment to borrow from the association.</p>
+            </div>
+        </div>
 
   <main>
         <h2>Catalog</h2>
@@ -30,8 +37,15 @@
             </ul>
   </main>
     
-    <footer class="footer-content">
-        <p>&copy; 2026 Föreningen-Resurskollen. All rights reserved.</p>
+            <section id="booking">
+                <h2>Borrowing</h2>
+                <p>You can request equipment for up to <strong>14 calendar days</strong>, including the first and last day. The association reviews each request before confirming a booking.</p>
+            </section>
+    <footer>
+        <div class="wrap bar">
+            <p id="about">Resurskollen helps association members find equipment to borrow.</p>
+            <a id="contact" href="mailto:info@resurskollen.example">info@resurskollen.example</a>
+        </div>
     </footer>
 </body>
 </html>
