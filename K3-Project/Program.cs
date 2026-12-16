@@ -43,20 +43,20 @@ class Program
         FindEquipment(3, equipmentsById);
 
 
-        var equipmentById = equipmentList
+        var filteredEquipment = equipmentList
             .Where(equipment => equipment.Status == false && equipment.FKCategoryId == 1)
             .OrderBy(equipment => equipment.EquipmentId)
             .Select(equipment => $"{equipment.EquipmentId} | {equipment.EquipmentName} | {FindCategoryName(equipment.FKCategoryId, categoryList)} | {equipment.Description}");
 
 
-        if (equipmentById.Count() == 0)
+        if (filteredEquipment.Count() == 0)
         {
             Console.WriteLine("No matches for filtered");
         }
         else
         {
             Console.WriteLine("Filter by status and category:");
-            foreach (string line in equipmentById)
+            foreach (string line in filteredEquipment)
             {
                 Console.WriteLine(line);
             }
