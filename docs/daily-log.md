@@ -1,5 +1,25 @@
+---
+## Daily Scrum
+Daily Scrum – 2026-12-16
+SM = P-A, PO = Victor
 
-
+- What have we completed or started since K3v1 and the workshops?
+  
+  We have finalized the choice of domain, generated and processed friction data, tested/run test data, and updated the Kanban board.
+     
+- What do we need to achieve today to get closer to the sprint goal?
+  
+  We need to assess our current status and continue building our searchable catalog. We also need to further develop the test data.
+  
+- Are there any obstacles, dependencies, or questions for the instructor?
+  
+  No obstacles at the moment.
+  
+- Who needs support or a review? Do we need to adjust the board or the plan?
+  
+  We need to create a user story on the Kanban board for the catalog, which we can then build upon.
+  
+--------
 ## Daily scrum
 Daily Scrum – 2026-12-09
 SM = Valentin & PO = P-A
