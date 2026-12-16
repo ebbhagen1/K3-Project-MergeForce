@@ -11,9 +11,7 @@ class Program
             new Equipment(1, "Kamera", "Canon EOS", false, 1, 1),
             new Equipment(2, "Spadel", "Röd", false, 2, 1),
             new Equipment(3, "Mikrofon", "HyperX", false, 1, 2),
-            new Equipment(4, "Tält", "3 man storlek", false, 3, 2),
-            new Equipment(3, "Mikrofon", "HyperX", false, 1, 2)
-
+            new Equipment(4, "Tält", "3 man storlek", false, 3, 2)
         };
 
         List<Category> categoryList = new List<Category>
