@@ -14,7 +14,7 @@
     --shadow: 0 10px 28px rgb(31 64 48 / 7%);
 }
 .site-header h1 {
-    color: #a34a26;
+    color: var(--focus);
 }
 
 /* menyn följer med när man scrollar */
@@ -62,4 +62,24 @@ nav ul {
     background: var(--paper);
     color: var(--text);
     text-align: left;
+}
+/* With this we have visible hover and focus state over links "keyboard nad mouse" */
+a {
+  color: var(--paper);                 
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Mouse pointer over the links */
+a:hover {
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.15);
+  text-decoration-thickness: 2px;
+}
+
+/* Keyboard focus (Tab) */
+a:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 2px;
 }
