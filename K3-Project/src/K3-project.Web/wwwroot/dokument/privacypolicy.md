@@ -27,7 +27,7 @@ We never sell your data or use it for marketing.
 Only association members who handle loans can see your data. We may use a hosting provider to run the site. They only process data on our behalf.
 
 ## How long do we keep your data?
-We keep loan data for 14 days from first loan day to last loan day. After that it is deleted or anonymized.
+We keep loan data from the first loan day to last loan day. After that it is deleted or anonymized.
 
 ## Your rights
 You have the right to:
