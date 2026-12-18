@@ -14,7 +14,11 @@
     --shadow: 0 10px 28px rgb(31 64 48 / 7%);
 }
 .site-header h1 {
-    color: #a34a26;
+    color: var(--focus);
+}
+
+.footer-content h3 {
+    color: var(--focus);
 }
 
 /* menyn följer med när man scrollar */
@@ -59,9 +63,29 @@ nav ul {
 
 .site-header.team-header {
     padding: 0;
-    background: var(--paper);
-    color: var(--text);
+    background: var(--paper, #fcf8ef);
+    color: var(--text, #25372e);
     text-align: left;
+}
+/* With this we have visible hover and focus state over links "keyboard nad mouse" */
+a {
+  color: var(--paper, #fcf8ef);                 
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Mouse pointer over the links */
+a:hover {
+  color: var(--text, #fcf8ef);
+  background: rgba(255, 255, 255, 0.15);
+  text-decoration-thickness: 2px;
+}
+
+/* Keyboard focus (Tab) */
+a:focus-visible {
+  outline: 3px solid var(--focus, #a34a26);
+  outline-offset: 3px;
+  border-radius: 2px;
 }
 
 .booking-wrapper {
