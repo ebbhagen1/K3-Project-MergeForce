@@ -52,5 +52,79 @@
             </footer>
         </div>
     </section>
+
+<div class="booking-wrapper">
+  <form class="Contact-form" name="LoanForm" method="post">
+
+    <div id="equipmentStatus" class="equipment-status" aria-live="polite">
+      Send a Loanrequest for equipment
+    </div>
+    
+    <div class="form-group">
+      <label for="fullname"></label>
+      <input
+        id="fullname"
+        name="FullName"
+        type="text"
+        autocomplete="name"
+        placeholder="First and last name"
+        required>
+    </div>
+
+    <div class="form-group">
+      <label for="email"></label>
+      <input
+        id="email"
+        name="Email"
+        type="email"
+        autocomplete="email"
+        placeholder="name@example.com"
+        required>
+    </div>
+
+    <div id="equipmentStatus" class="equipment-status" aria-live="polite">
+      Select equipment and dates to see status
+    </div>
+
+    <div class="form-group">
+      <label for="equipment"></label>
+      <select id="equipment" name="Equipment" required>
+        <option value="">Choose equipment</option>
+        <option value="Tent">Tent</option>
+        <option value="Spadel">Shovel</option>
+        <option value="Kamera">Camera</option>
+      </select>
+    </div>
+    
+    <div class="form-group date-range">
+      <div>
+        <label for="startDate">Start date</label>
+        <input id="startDate" name="StartDate" type="date" required>
+      </div>
+
+      <div>
+        <label for="endDate">End date</label>
+        <input id="endDate" name="EndDate" type="date" required>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="locationDetails">Location, details</label>
+      <input
+        id="locationDetails"
+        name="CreatedAtLocationDetails"
+        type="text"
+        placeholder="e.g. Club house - shelf 2, extra info">
+    </div>
+
+    <div class="form-actions">
+      <button class="btn" type="submit">Send request</button>
+    </div>
+  </form>
+</div>  
+    
+    <footer class="footer-content">
+        <p>&copy; 2026 Föreningen-Resurskollen. All rights reserved.</p>
+    </footer>
 </body>
 </html>
