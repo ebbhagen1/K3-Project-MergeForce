@@ -4,7 +4,7 @@
     --surface: #fffdf7;
     --text: #25372e;
     --muted: #56675b;
-    --green: #234b3b;
+    --green: #17392c;
     --green-dark: #17392c;
     --mint: #edf1e4;
     --peach: #efb294;
@@ -12,9 +12,23 @@
     --focus: #a34a26;
     --radius: 1.25rem;
     --shadow: 0 10px 28px rgb(31 64 48 / 7%);
+
+    --body-bg: #9c988e;
+    --ink: #0b0c0b;
+    --card-bg: #969386;
+    --card-ink: #111111;
+    --field-border: #17392c;
+    --field-focus-border: #17392c;
+    --field-focus-ring: rgb(96 170 123);
+    --btn-hover-green: #2d9156;
+    --btn-hover-border: #7e9686;
+    --danger: #cc1f33;
+    --danger-hover: #e05f6e;
 }
 .site-header h1 {
     color: var(--focus);
+     margin: 12px;
+    line-height: 1.1
 }
 
 .footer-content h3 {
@@ -40,11 +54,6 @@ body {
     background: var(--green);
     color: var(--surface);
     text-align: center;
-}
-
-.site-header h1 {
-    margin: 12;
-    line-height: 1.1;
 }
 
 .site-header nav a {
@@ -88,14 +97,145 @@ a:focus-visible {
   border-radius: 2px;
 }
 
+.search-card,
+.search-card *,
+.search-card *::before,
+.search-card *::after {
+    box-sizing: border-box;
+}
+
+.search-card {
+    max-width: 1040px;
+    margin: 24px auto;
+    padding: 20px;
+    background-color: var(--card-bg);
+    border-radius: 6px;
+    color: var(--card-ink);
+    box-shadow: var(--shadow, 0 10px 28px rgb(31 64 48 / 7%));
+}
+
+.search-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.search-banner {
+    padding: 10px 14px;
+    background-color: var(--field-border);
+    color: var(--paper);
+    border-radius: 5px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.search-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    align-items: end;
+}
+
+.search-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.search-field label {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--card-ink);
+}
+
+.input-with-clear {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.search-field input,
+.search-field select {
+    width: 100%;
+    min-width: 0;
+    height: 46px;
+    padding: 10px 14px;
+    font-size: 1rem;
+    font-family: system-ui, -apple-system, sans-serif;
+    color: var(--card-ink);
+    background-color: var(--surface);
+    border: 2px solid var(--field-border);
+    border-radius: 7px;
+    outline: none;
+}
+
+.input-with-clear input {
+    padding-right: 38px; 
+}
+
+.clear-btn {
+    position: absolute;
+    right: 6px;
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--f);
+    font-size: 1.2rem;
+    line-height: 1;
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.input-with-clear input:not(:placeholder-shown) + .clear-btn { 
+    display: inline-flex;
+}
+
+.clear-btn:hover {
+    background-color: var(--mint);
+    color: var(--green-dark);
+}
+
+.search-field input:focus-visible,
+.search-field select:focus-visible,
+.clear-btn:focus-visible {
+    border-color: var(--field-focus-border);
+    box-shadow: 0 0 0 3px var(--field-focus-ring);
+}
+
+.search-btn-primary {
+    height: 46px;
+    padding: 0 24px;
+    font-size: 1rem;
+    font-weight: 700;
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: var(--field-border);
+    color: var(--surface);
+    border: 2px solid var(--field-border);
+    border-radius: 7px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.search-btn-primary:hover {
+    background-color: var(--btn-hover-green);
+    border-color: var(--btn-hover-border);
+}
+
 .booking-wrapper {
   max-width: 720px;
   margin: 20px auto;
   padding: 20px;
-  background-color: #969386;
+  background-color: var(--card-bg);
   border-radius: 6px;
   font-family: Georgia, "Times New Roman", serif;
-  color: #111111;
+  color: var(--card-ink);
   box-sizing: border-box;
 }
 
@@ -122,7 +262,7 @@ a:focus-visible {
 .form-group label {
   font-size: 0.95rem;
   font-weight: bold;
-  color: #111111;
+  color: var(--card-ink);
 }
 
 .form-group label:empty {
@@ -139,9 +279,9 @@ a:focus-visible {
   padding: 12px 14px;
   font-size: 1rem;
   font-family: system-ui, -apple-system, sans-serif;
-  color: #111111;
-  background-color: #ffffff;
-  border: 2px solid #2d533c;
+  color: var(--card-ink);
+  background-color: var(--surface);
+  border: 2px solid var(--field-border);
   border-radius: 7px;
   outline: none;
   appearance: none;
@@ -158,14 +298,14 @@ a:focus-visible {
 
 .form-group input:focus,
 .form-group select:focus {
-  border-color: #1c3827;
-  box-shadow: 0 0 0 3px rgb(125, 201, 153);
+  border-color: var(--field-focus-border);
+  box-shadow: 0 0 0 3px var(--field-focus-ring);
 }
 
 .equipment-status {
   padding: 10px 14px;
-  background-color: #2d533c;
-  color: #f4f4f0;
+  background-color: var(--field-focus-border);
+  color: var(--paper);
   border-radius: 5px;
   font-size: 0.95rem;
   font-family: system-ui, -apple-system, sans-serif;
@@ -197,6 +337,11 @@ a:focus-visible {
     flex: 1 1 0;
     min-width: 0;
   }
+
+  .search-row {
+        /* Name ~20% bredare än standard (1.2fr), Category smalare (0.72fr), Location (1fr), Search (auto) */
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.72fr) minmax(0, 0.70fr) auto;
+    }
 }
 
 .form-actions {
@@ -210,8 +355,8 @@ a:focus-visible {
   font-size: 1rem;
   font-weight: bold;
   font-family: system-ui, -apple-system, sans-serif;
-  color: #ffffff;
-  background-color: #cc1f33;
+  color: var(--surface);
+  background-color: var(--danger);
   border: none;
   border-radius: 6px;
   cursor: pointer;
@@ -219,7 +364,7 @@ a:focus-visible {
 }
 
 .btn:hover {
-  background-color: #e05f6e;
+  background-color: var(--danger-hover);
 }
 
 .btn:active {
