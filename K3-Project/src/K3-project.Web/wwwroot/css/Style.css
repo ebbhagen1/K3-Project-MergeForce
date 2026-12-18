@@ -32,6 +32,11 @@ body {
   box-shadow: 0 2px 8px rgba(0,0,0,0.15);
 }
 
+.site-header .brand:hover {
+    background: none;   /* cancel the global a:hover background on the brand */
+    color: var(--peach);  /* keep your brand color */
+}
+
 .brand {
   color: var(--peach);
   letter-spacing: -0.02em;
@@ -43,6 +48,7 @@ body {
   padding: 0.5rem 0.25rem;
   position: relative;
 }
+
 .site-header .brand::after {
     content: "";
     position: absolute;
@@ -73,6 +79,20 @@ nav ul {
   gap: 0.5rem;
   margin: 0;
   padding: 0;
+}
+/* With this we have visible hover and focus state over links "keyboard nad mouse" */
+a {
+  color: var(--paper, #fcf8ef);                 
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+
+/* Keyboard focus (Tab) */
+form a:focus-visible {
+  outline: 3px solid var(--focus, #a34a26);
+  outline-offset: 3px;
+  border-radius: 2px;
 }
 
 .booking-wrapper {
@@ -241,5 +261,10 @@ nav ul {
     }
     .site-header .brand:hover::after {
         width: 100%;
+    }
+    div a:hover {
+      color: var(--text, #fcf8ef);
+      background: rgba(255, 255, 255, 0.15);
+      text-decoration-thickness: 2px;
     }
 }
