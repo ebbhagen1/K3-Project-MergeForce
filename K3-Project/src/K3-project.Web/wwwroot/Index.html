@@ -23,35 +23,51 @@
   </header>
 
   <main>
+
+  <section id="Search" class="search-card" aria-label="Search and filter equipment">
+    <form id="searches" class="search-form">
+        <div class="search-banner">Search and filter equipment</div>
+
+        <div class="search-row">
+            <div class="search-field search-field-name">
+                <label for="search-name">Name</label>
+                <div class="input-with-clear">
+                    <input id="search-name" name="name" type="text" placeholder="Equipment ..">
+                    <button type="button" class="clear-btn" data-clear="search-name" aria-label="Clear name">×</button>
+                </div>
+            </div>
+
+            <div class="search-field search-field-category">
+                <label for="search-category">Category</label>
+                <select id="search-category" name="category">
+                    <option value="">All categories</option>
+                    <option value="Media">Media</option>
+                    <option value="Tools">Tools</option>
+                    <option value="Outdoor">Outdoor</option>
+                </select>
+            </div>
+
+            <div class="search-field search-field-location">
+                <label for="search-location">Location</label>
+                <div class="input-with-clear">
+                    <input id="search-location" name="location" type="text" placeholder="Place or room">
+                    <button type="button" class="clear-btn" data-clear="search-location" aria-label="Clear location">×</button>
+                </div>
+            </div>
+
+            <div class="search-field search-field-submit">
+                <button type="submit" class="search-btn-primary">Search</button>
+            </div>
+        </div>
+    </form>
+</section>
+
         <h2>Catalog</h2>
             <ul>
                 <li>shovel</li>
                 <li>tent</li>
             </ul>
   </main>
-    <section>
-        <div id="footer">
-            <footer class="footer-content" aria-label="Page footer">
-                <nav aria-label="footer link">
-                    <div id="about">
-                    
-                        <h3>ABOUT: ASSOCIATION-RESURSKOLLEN</h3>
-                         <p>Resurskollen started in 2026 in a cold garage in Umeå, when a group of
-                        neighbours got tired of everyone borrowing the same drill and never putting
-                        it back where it belonged. They formed the association Resurskollen, with
-                        some help from students at Chas Academy in Umeå, who built a web application
-                        to keep track of the equipment.
-                        </p>
-                    
-                    </div>
-                    <a href="dokument/privacypolicy.md" target="_blank" rel="noopener">Privacy policy</a><br>
-                    <a href="dokument/Rulesofborrowing.md" target="_blank" rel="noopener">Rules of borrowing</a>
-                    <p>Contact for technical support: <a href="mailto:info@resurskollen.example">info@resurskollen.example</a></p>
-                </nav>
-                <p>&copy; 2026 Föreningen-Resurskollen. All rights reserved.</p>
-            </footer>
-        </div>
-    </section>
 
 <div class="booking-wrapper">
   <form class="Contact-form" name="LoanForm" method="post">
@@ -122,9 +138,29 @@
     </div>
   </form>
 </div>  
-    
-    <footer class="footer-content">
-        <p>&copy; 2026 Föreningen-Resurskollen. All rights reserved.</p>
-    </footer>
+        
 </body>
+    <section>
+        <div id="footer">
+            <footer class="footer-content" aria-label="Page footer">
+                <nav aria-label="footer link">
+                    <div id="about">
+                    
+                        <h3>ABOUT: ASSOCIATION-RESURSKOLLEN</h3>
+                         <p>Resurskollen started in 2026 in a cold garage in Umeå, when a group of
+                        neighbours got tired of everyone borrowing the same drill and never putting
+                        it back where it belonged. They formed the association Resurskollen, with
+                        some help from students at Chas Academy in Umeå, who built a web application
+                        to keep track of the equipment.
+                        </p>
+                    
+                    </div>
+                    <a href="dokument/privacypolicy.md" target="_blank" rel="noopener">Privacy policy</a><br>
+                    <a href="dokument/Rulesofborrowing.md" target="_blank" rel="noopener">Rules of borrowing</a>
+                    <p>Contact for technical support: <a href="mailto:info@resurskollen.example">info@resurskollen.example</a></p>
+                </nav>
+                <p>&copy; 2026 Föreningen-Resurskollen. All rights reserved.</p>
+            </footer>
+        </div>
+    </section>
 </html>
