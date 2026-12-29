@@ -1,5 +1,27 @@
 ---
 ## Daily Scrum
+Daily Scrum – 2026-12-29
+SM = Victor, PO = Valentin
+
+- What have we completed or started since K3v2 and the workshops?
+
+we have started on the frontend, including the footer, header and the serach and filteringsbox. 
+
+- What do we need to achieve today to get closer to the sprint goal?
+
+They need to be reviewed. Change requestlog.
+
+- Are there any obstacles, dependencies, or questions for the instructor?
+
+We will plan how to implement interfaces and classes. 
+Lack of time and the Christmas holiday. 
+
+- Who needs support or a review? Do we need to adjust the board or the plan?
+
+3 reviews and adjust the kanban board. 
+
+------
+## Daily Scrum
 Daily Scrum – 2026-12-16
 SM = P-A, PO = Victor
 
